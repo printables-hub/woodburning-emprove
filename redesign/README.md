@@ -35,6 +35,7 @@ Same 66 subjects as the old book, so buyers get the same designs, but now printa
 
 | File | What |
 |---|---|
+| `book-designs.zip` | All 65 old designs from the book, cut as squares (use them as image 1 in Method A) |
 | `designs.csv` | All 66 designs: id, old page, title, format, subject, details. Edit here to change a design. |
 | `NANO-BANANA-PROMPTS.md` | Ready-to-paste prompts. Rebuild after editing the CSV: `python3 tools/make_prompts.py` |
 | `style-reference.png` | Style reference to attach in Nano Banana Pro |
