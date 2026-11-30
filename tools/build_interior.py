@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Build the new KDP interior: each old design on the front, its new black & white version on the back.
 
-    python3 tools/build_interior.py --new <Generated.Pyrography.Templates.zip> --out <interior.pdf>
+    python3 tools/build_interior.py --new <zip> [<more zips> ...] --out <interior.pdf>
 
 Inputs:
   redesign/book-designs.zip   old designs from the book (square cuts)
   redesign/new-images.csv     which new image goes behind which old page
-  --new                       zip with the new images (from the GitHub release)
+  --new                       one or more zips with the new images (from the GitHub release)
   redesign/qr-code.png        QR code for the last page
 
 Page: 8.75 x 11.25 in = 8.5 x 11 in trim + 0.125 in bleed on every side.
@@ -41,14 +41,24 @@ JPEG_Q = 92                            # visually lossless, keeps the PDF well u
 pdfmetrics.registerFont(TTFont("DejaVu", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
 
 
-def square_crop(img, margin=0.02, white=245):
-    """Crop to the artwork, then centre it on a white square with a small margin."""
+def art_box(img, dark=200, trim=0.001):
+    """Box around the real artwork: dark pixels only, ignoring the outermost 0.1 % (faint specks, JPEG noise)."""
     g = np.asarray(img.convert("L"))
-    ys, xs = np.nonzero(g < white)
-    img = img.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))
-    side = max(img.size) + 2 * round(max(img.size) * margin)
+    ys, xs = np.nonzero(g < dark)
+    x0, x1 = np.quantile(xs, [trim, 1 - trim])
+    y0, y1 = np.quantile(ys, [trim, 1 - trim])
+    return x0, y0, x1 + 1, y1 + 1
+
+
+def square_crop(img, margin=0.02):
+    """Centre the artwork on a white square with a small margin, so the front and back line up exactly."""
+    x0, y0, x1, y1 = art_box(img)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    side = round(max(x1 - x0, y1 - y0) * (1 + 2 * margin))
+    left, top = round(cx - side / 2), round(cy - side / 2)
     sq = Image.new(img.mode, (side, side), "white" if img.mode == "RGB" else 255)
-    sq.paste(img, ((side - img.width) // 2, (side - img.height) // 2))
+    sq.paste(img.crop((max(0, left), max(0, top), min(img.width, left + side), min(img.height, top + side))),
+             (max(0, -left), max(0, -top)))
     return sq
 
 
@@ -74,14 +84,19 @@ def place(c, path, page_no, size):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--new", required=True, help="zip with the new black & white images")
+    ap.add_argument("--new", required=True, nargs="+", help="zip(s) with the new black & white images")
     ap.add_argument("--old", default=str(ROOT / "redesign" / "book-designs.zip"))
     ap.add_argument("--map", default=str(ROOT / "redesign" / "new-images.csv"))
     ap.add_argument("--qr", default=str(ROOT / "redesign" / "qr-code.png"))
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
 
-    old_zip, new_zip = zipfile.ZipFile(a.old), zipfile.ZipFile(a.new)
+    old_zip = zipfile.ZipFile(a.old)
+    new_files = {}
+    for z in a.new:
+        zf = zipfile.ZipFile(z)
+        for n in zf.namelist():
+            new_files.setdefault(n, zf)
     old_by_page = {int(m.group(1)): n for n in old_zip.namelist() if (m := re.search(r"page-(\d+)_", n))}
     rows = list(csv.DictReader(open(a.map, encoding="utf-8")))
     tmp = Path(tempfile.mkdtemp())
@@ -92,7 +107,7 @@ def main():
     for r in rows:
         p = int(r["old_page"])
         # front: the old design, unchanged pixels, saved as high-quality JPEG
-        old = Image.open(io.BytesIO(old_zip.read(old_by_page[p]))).convert("RGB")
+        old = square_crop(Image.open(io.BytesIO(old_zip.read(old_by_page[p]))).convert("RGB"))
         f_old = tmp / f"old-{p:03d}.jpg"
         old.save(f_old, quality=JPEG_Q)
         frame(c)
@@ -101,7 +116,7 @@ def main():
         # back: the new black & white version (or an empty framed page until it exists)
         frame(c)
         if r["new_image"]:
-            new = square_crop(Image.open(io.BytesIO(new_zip.read(r["new_image"]))).convert("L"))
+            new = square_crop(Image.open(io.BytesIO(new_files[r["new_image"]].read(r["new_image"]))).convert("L"))
             f_new = tmp / f"new-{p:03d}.jpg"
             new.save(f_new, quality=JPEG_Q)
             place(c, f_new, page, DESIGN)
