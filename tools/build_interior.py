@@ -24,6 +24,8 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image
+from pypdf import PdfReader, PdfWriter
+from reportlab import rl_config
 from reportlab.lib.units import inch
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -39,6 +41,17 @@ QR_SIZE = 5.16 * inch                  # same size as in the old book
 JPEG_Q = 92                            # visually lossless, keeps the PDF well under 100 MB
 # reportlab always declares a default font; use an embedded one so KDP sees no unembedded fonts
 pdfmetrics.registerFont(TTFont("DejaVu", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+rl_config.useA85 = 0                   # plain binary image streams (ASCII85 makes every image 25 % bigger)
+
+
+def strip_metadata(src, dst):
+    """Rewrite the PDF without any metadata: no document info (title, author, producer, dates), no XMP."""
+    w = PdfWriter(clone_from=PdfReader(src))
+    w.metadata = None
+    if "/Metadata" in w._root_object:
+        del w._root_object["/Metadata"]
+    with open(dst, "wb") as fh:
+        w.write(fh)
 
 
 def art_box(img, dark=200, trim=0.001):
@@ -100,9 +113,8 @@ def main():
     old_by_page = {int(m.group(1)): n for n in old_zip.namelist() if (m := re.search(r"page-(\d+)_", n))}
     rows = list(csv.DictReader(open(a.map, encoding="utf-8")))
     tmp = Path(tempfile.mkdtemp())
-    c = canvas.Canvas(a.out, pagesize=(PW, PH), initialFontName="DejaVu", initialFontSize=10)
-    c.setTitle("Woodburning Templates")
-    c.setAuthor("")
+    raw_pdf = tmp / "raw.pdf"
+    c = canvas.Canvas(str(raw_pdf), pagesize=(PW, PH), initialFontName="DejaVu", initialFontSize=10)
     page, missing = 1, []
     for r in rows:
         p = int(r["old_page"])
@@ -132,6 +144,7 @@ def main():
     place(c, f_qr, page, QR_SIZE)
     c.showPage()
     c.save()
+    strip_metadata(raw_pdf, a.out)
     print(f"wrote {a.out}: {page} pages, {len(rows) - len(missing)} backs with new designs, {len(missing)} empty backs")
     if missing:
         print("empty backs (no new image yet): " + ", ".join(missing))
