@@ -1,6 +1,41 @@
 # Nano Banana Pro prompts: new black & white designs
 
+## Method A (recommended): redraw the old picture in the new style
+
+Start a **new chat** in Gemini for every design and choose Nano Banana Pro. Attach **two images in this order**:
+1. the old design from `book-designs.zip` (for example `page-003_mushroom-trio.png`)
+2. `redesign/style-reference.png` (the fine-line stag)
+
+Then paste this prompt. It is the same for every round design (pages 1 to 117):
+
+```
+I am attaching two images. Image 1 is my old wood burning design. Image 2 shows the style I want.
+Redraw the design from image 1 as a brand-new black and white pyrography (wood burning) template in exactly the style of image 2.
+KEEP from image 1: the same subject, the same pose, the same layout and the round shape.
+TAKE from image 2: the style. Clean, confident black outlines of medium weight, light and airy, lots of white space. Light stippled dots and a few short hatching strokes only on the shadow side. Small solid black accents only for the pupils and the deepest shadows. Realistic and elegant, never cartoon.
+REMOVE from image 1 everything that is not a line drawing: the wood texture, the brown and orange colours, the glow, the dark background, the dark night sky, the thick dark ring around the edge and all large black areas. Show a night sky only with a few small outlined stars.
+The result must be mostly white (about 10 to 20 percent black) and easy for a beginner to trace and burn. Pure black lines on a pure white background. No grey, no colour, no gradients, no text, no signature.
+FORMAT: square image at the highest resolution. The design fits inside a circle with empty white corners, nothing cut off.
+```
+
+For the seven black tattoo designs (pages 119 to 131), use the same prompt but change the last line to:
+`FORMAT: portrait 3:4 image at the highest resolution, no circle. Replace the big solid black areas with outlines and light stippling.`
+
+For the two mirror frames (pages 65 and 85), add:
+`The centre must be completely EMPTY white space for a name: no mirror, no glass, nothing inside.`
+
+**Fix it in the same chat** if the result is not right:
+- still brown or wooden: `Remove all wood texture and colour. Only pure black lines on pure white.`
+- too dark: `Too dark. Remove the big black areas, keep outlines and only a little stippling, about 15 percent black.`
+- too faint: `Too faint to trace. Make the outlines thicker and add a bit more stippled shading on the shadow side.`
+- changed too much: `Stay closer to image 1: the same pose and the same layout.`
+
+Designs with no old picture (D10 Raven and Moon, D57 Moon Fox) and the tulip bouquet D50: use Method B below.
+
+## Method B: text prompts (no old picture needed)
+
 One prompt per design, in book order. Each prompt is complete: copy the whole grey box.
+Use it for the new designs, or when Method A keeps coming out brown or too dark.
 
 ## How to make each design
 

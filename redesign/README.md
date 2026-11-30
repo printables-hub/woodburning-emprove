@@ -22,7 +22,7 @@ Same 66 subjects as the old book, so buyers get the same designs, but now printa
 
 ## Steps
 
-1. **You:** make each design with Nano Banana Pro using `NANO-BANANA-PROMPTS.md`
+1. **You:** make each design with Nano Banana Pro using `NANO-BANANA-PROMPTS.md` (Method A: attach the old picture from `book-designs.zip` and redraw it in the new style)
    (attach `style-reference.png` every time). Save as `D01.png` … `D66.png` and upload them to `inbox/`.
    You can upload in batches (for example 10 at a time).
 2. **Claude:** runs `python3 tools/clean.py --sheet` to make each file pure black & white at 300 DPI
