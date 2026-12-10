@@ -7,7 +7,7 @@ Usage:
 For every image it reports:
   px     - shortest side in pixels
   dpi    - effective print resolution at --art-inches wide (KDP wants 300)
-  ink    - share of the page that is dark (tracing templates should be under ~18%)
+  ink    - share of the page that is dark (shaded patterns should be under ~32%)
   solid  - share of the page covered by big solid-black blobs (should be ~0)
   sepia  - average colour saturation (line art should be ~0, i.e. pure grey/black)
 
@@ -19,7 +19,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-INK_MAX = 0.18      # competitor's best seller sits around 0.13-0.21 incl. margins
+INK_MAX = 0.32      # shaded pyrography patterns (stipple + hatching); above this it prints too dark to trace
 SOLID_MAX = 0.03    # big black areas are what reviewers call "too dark"
 SEPIA_MAX = 0.06    # brown/sepia tint means it is a "finished burn", not a pattern
 DPI_MIN = 300

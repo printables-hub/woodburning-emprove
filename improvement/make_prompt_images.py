@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).parent))
-from make_prompt_pack import D, WHY, prompt_for  # noqa: E402
+from make_prompt_pack import D, prompt_for  # noqa: E402
 
 W = 1200
 PAD = 50
@@ -19,18 +19,12 @@ BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
 def make(page, n, src, out):
-    name, action, level, _, _ = D[page]
+    name, level, _, _ = D[page]
     art = Image.open(src / f"p{page:03d}.png").convert("RGB")
     art.thumbnail((W - 2 * PAD, 1000))
-
-    if action == "KEEP":
-        head = "AI: REDRAW THE PICTURE ABOVE AS LINE ART"
-        color = (27, 110, 46)
-    else:
-        head = "AI: MAKE A NEW DESIGN (ignore the picture above)"
-        color = (179, 38, 30)
-    body = prompt_for(page).replace("Use the attached image only as a reference",
-                                    "Use the picture above only as a reference")
+    head = "AI: REDRAW THE PICTURE ABOVE AS A SHADED PYROGRAPHY PATTERN"
+    color = (27, 110, 46)
+    body = prompt_for(page)
     body += " IMPORTANT: Do not copy this written text or the picture's labels into the new image."
 
     f_head = ImageFont.truetype(BOLD, 26)
