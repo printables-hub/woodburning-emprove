@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Prompts to replace the 20 'coloring page' designs (same subject, fully shaded)
-plus 30 new bonus designs. Output in batches of max 24.
+"""Prompts for 20 NEW book designs (replacing the 20 'coloring page' designs,
+which move to the bonus) plus 30 new bonus designs. Output in batches of max 24.
 
 Usage: python3 make_reshade_prompts.py <output_dir>
 """
@@ -29,30 +29,30 @@ LEVEL = {
     "Advanced": "Advanced level: rich detail, fine texture strokes and a full range of tones.",
 }
 
-REF = ("If an image is attached, keep its subject, pose and composition, but redraw it fully shaded. ")
 
-# ---- 20 book designs that look like coloring pages: same subject, fully shaded
-RESHADE = [
-    (1, "Luna Moth", "Easy", "a luna moth seen from above with long trailing tails, soft gradient shading on the wings from body to edges, eye spots, fuzzy shaded body and feathery antennae, resting on two leaves"),
-    (2, "Toadstool Mushrooms", "Easy", "three toadstool mushrooms of different heights on a mossy mound with grass and small ferns, rounded caps shaded dark at the edges with white spots left bare, shaded gills underneath"),
-    (3, "Snowy Cabin", "Medium", "a small log cabin with glowing windows among snowy pine trees, smoke curling from the chimney, a night sky in soft stippling with white stars and a crescent moon, blue-grey shadows on the snow drawn with light stippling"),
-    (4, "Hummingbird and Trumpet Flowers", "Medium", "a hummingbird hovering and sipping from trumpet flowers, iridescent throat shown with tiny overlapping scales, shaded wings with motion, leaves and vines with dark shadows between them"),
-    (5, "Simple Butterfly", "Easy", "a butterfly with open wings decorated with flowing swirl patterns, wings shaded darker near the body and lighter at the edges, resting on a flower head"),
-    (8, "White-tailed Deer", "Advanced", "a white-tailed deer buck with full antlers standing in a forest clearing, realistic shaded fur with pull strokes, light chest, shaded ferns and trees behind"),
-    (9, "Sunburst Butterfly", "Easy", "a butterfly with patterned wings in front of a fan of sunrays, the wings richly shaded with stippling, the rays drawn as fine lines fading outward"),
-    (10, "Sea Turtle", "Medium", "a sea turtle swimming over coral and seaweed, shell plates shaded darker at the edges, wrinkled shaded skin, light rays coming through the water and small bubbles"),
-    (11, "Tall Ship", "Advanced", "a three-masted tall ship with billowing shaded sails on rolling waves, detailed rigging, darker hull, waves with foam and shaded troughs, a few seagulls and soft clouds"),
-    (13, "Horse Head", "Medium", "a horse head in side view with a long flowing shaded mane, realistic shading on the muzzle, cheek and neck muscles, a bright eye highlight"),
-    (15, "Mermaid", "Medium", "a mermaid swimming upward with long flowing shaded hair, a scaled tail with each scale shaded, fins with fine lines, swirling waves and bubbles around her"),
-    (17, "Rabbit in Wildflowers", "Easy", "a rabbit sitting among wildflowers and grass, soft fluffy fur shaded with short pull strokes, darker ears and back, light chest, shaded grass at the base"),
-    (18, "Little Hedgehog", "Easy", "a hedgehog walking among autumn leaves with a small mushroom, spines drawn as dense shaded strokes, soft shaded face and belly, cast shadow on the ground"),
-    (19, "Fox Face", "Medium", "a front-facing red fox face with large ears, realistic fur shading with pull strokes, white cheeks and chest left light, dark ear insides and soft shading around the eyes"),
-    (20, "Classic Rose", "Easy", "a single open rose with stem, leaves and a few thorns, each petal shaded darker at its base and where it tucks under another, leaves with shaded veins"),
-    (21, "Sunflower", "Easy", "a large sunflower with petals shaded from base to tip, a seed head filled with circular scumbling texture darker at the edge, two shaded leaves"),
-    (23, "Wolf on the Rock", "Medium", "a wolf sitting on a rocky outcrop under a full moon, thick shaded fur with pull strokes, shaded rock texture with crosshatching, pine trees and a stippled night sky"),
-    (24, "Tulip with Sunrays", "Easy", "a single tulip with two leaves in front of fine sunrays, petals shaded with soft gradients and fine vein lines, leaves shaded darker toward the stem"),
-    (43, "Winged Unicorn", "Medium", "a winged unicorn rearing up with flowing shaded mane and tail, feathered wings shaded row by row, muscular body with soft shading, small stars and clouds around"),
-    (56, "Dragonfly", "Easy", "a dragonfly resting on a reed, four veined wings with light stippled tone, a shaded segmented body, the reed and water ripples below"),
+# ---- 20 NEW designs for the book. Each takes the place of a 'coloring page' design
+# (book pattern number shown), which moves to the bonus file.
+BOOK_NEW = [
+    (1, "Elephant with Mandala Ear", "Medium", "an elephant head in side view with its large ear filled with a delicate mandala pattern, trunk curled up"),
+    (2, "Tiger Portrait", "Advanced", "a front-facing tiger portrait with bold stripes drawn as shaded fur strokes and intense eyes"),
+    (3, "Panda with Bamboo", "Easy", "a giant panda sitting and eating a bamboo stalk, bamboo leaves around it"),
+    (4, "Penguin and Chick", "Easy", "an emperor penguin standing on the ice with a fluffy chick at its feet"),
+    (5, "Polar Bear on the Ice", "Medium", "a polar bear standing on an ice floe with northern lights drawn as soft stippled ribbons in the sky"),
+    (8, "Giraffe among Acacia", "Medium", "a giraffe head and long neck reaching for acacia leaves, patterned coat shaded"),
+    (9, "Flamingo in the Lagoon", "Easy", "a flamingo standing on one leg in a shallow lagoon with ripples and reeds"),
+    (10, "Macaw Parrot", "Medium", "a macaw parrot perched on a tropical branch with large leaves, long tail feathers"),
+    (11, "Seahorse and Seaweed", "Easy", "a seahorse with a curled tail among swaying seaweed and small bubbles"),
+    (13, "Floating Jellyfish", "Easy", "a jellyfish drifting with long flowing tentacles and a dome-shaped bell"),
+    (15, "Tree Frog", "Easy", "a tree frog sitting on a large leaf with water droplets, big round eyes"),
+    (17, "Swans in Love", "Easy", "two swans on a calm lake facing each other so their necks form a heart shape"),
+    (18, "Cactus and Succulents", "Easy", "a clay pot with a cactus and several succulents of different shapes"),
+    (19, "Desert Sunset", "Medium", "a desert scene with tall saguaro cacti, a mesa on the horizon and a setting sun with rays"),
+    (20, "Wagon Wheel and Wildflowers", "Easy", "an old wooden wagon wheel leaning against a fence post with wildflowers growing through it"),
+    (21, "Cowboy Boots and Hat", "Medium", "a pair of western cowboy boots with stitched patterns and a cowboy hat with a lasso"),
+    (23, "Guitar and Roses", "Medium", "an acoustic guitar with a few roses and leaves wrapped around its neck"),
+    (24, "Tea Time", "Easy", "a vintage teapot and two teacups with steam rising, a few sugar cubes and a spoon"),
+    (43, "Bonsai Tree", "Medium", "a twisted bonsai tree with layered foliage pads in a shallow ceramic pot"),
+    (56, "Pagoda by the Lake", "Advanced", "a Japanese pagoda on the shore of a lake with a mountain behind and cherry trees in bloom"),
 ]
 
 # ---- 30 new bonus designs (not in the book, not in the first bonus list)
@@ -93,11 +93,11 @@ NEW_BONUS = [
 def main(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    assert len(RESHADE) == 20 and len(NEW_BONUS) == 30
+    assert len(BOOK_NEW) == 20 and len(NEW_BONUS) == 30
     batches = [
-        ("BATCH_1_REPLACE_BOOK_DESIGNS", "Replace the 20 coloring-page designs in the book (same subject, fully shaded)",
-         [(f"#{n:02d} {t} [{lvl}]  (book pattern {n})", REF + f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
-          for n, t, lvl, d in RESHADE]),
+        ("BATCH_1_NEW_BOOK_DESIGNS", "20 new designs for the book (each replaces a coloring-page design)",
+         [(f"#N{i:02d} {t} [{lvl}]  (takes the place of book pattern {n})", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
+          for i, (n, t, lvl, d) in enumerate(BOOK_NEW, 1)]),
         ("BATCH_2_NEW_BONUS", "New bonus designs 1-24",
          [(f"#B{i:02d} {t} [{lvl}]", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[:24], 1)]),
@@ -105,10 +105,8 @@ def main(out):
          [(f"#B{i:02d} {t} [{lvl}]", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[24:], 25)]),
     ]
-    md = ["# 50 prompts: fix the coloring-page designs + new bonus designs\n",
-          "Settings in Flow: portrait 3:4, highest resolution (2K or 4K). "
-          "For batch 1 you can also upload the current book image as a reference: the prompt keeps its "
-          "composition and adds the shading.\n",
+    md = ["# 50 new design prompts: 20 for the book + 30 for the bonus\n",
+          "Settings in Flow: portrait 3:4, highest resolution (2K or 4K). No reference image needed.\n",
           "If a result is still too plain, reply: *Add much more shading: stippling and hatching on every part, "
           "deeper shadows, keep the highlights white.*\n",
           "If it is too dark, reply: *Make it lighter: less dense hatching, no filled black shapes.*\n"]
@@ -116,7 +114,7 @@ def main(out):
         (out / f"{fname}.txt").write_text("\n\n".join(f"{h}\n{p}" for h, p in items) + "\n")
         md.append(f"\n## {heading} ({len(items)})\n")
         md += [f"**{h}**\n\n```\n{p}\n```\n" for h, p in items]
-    (out / "RESHADE_AND_BONUS_50_PROMPTS.md").write_text("\n".join(md))
+    (out / "NEW_50_PROMPTS.md").write_text("\n".join(md))
     print("written to", out)
 
 
