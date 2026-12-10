@@ -8,25 +8,26 @@ import sys
 from pathlib import Path
 
 STYLE = (
-    "Style: a FULLY SHADED pyrography (wood burning) drawing in black ink on pure white paper, like a finished "
-    "pyrography artwork reference. This must NOT look like a coloring page: no empty outline shapes. "
-    "Every part of the subject has tone and texture: stippling dots that get denser in the shadows, hatching and "
-    "cross-hatching for mid-tones, short directional pull strokes that follow the form for fur, feathers, hair, "
-    "petals, grass and bark, and small circular scribble texture for rough surfaces. "
-    "Strong light from the upper left: bright white highlights, soft mid-tones and deep shadows with smooth, "
-    "gradual transitions, so the subject looks three-dimensional and realistic. "
-    "Include a shaded setting around the subject (ground, grass, foliage, water or a stippled sky) that fades to "
-    "white at the edges. Varied line weight, crisp details. "
-    "The darkest areas are made of dense lines and dots, never one flat solid black fill. "
-    "No wood texture background, no brown or sepia, no color, no grey wash, no frame, no text, no signature. "
-    "The subject is large and centered, filling about 90% of the page. "
-    "High contrast, sharp, print-ready, black and white only, 4K, portrait 3:4."
+    "Style: a STYLIZED decorative pyrography pattern, a bold black ink design made for wood burning, like a "
+    "tattoo flash or linocut illustration. NOT a realistic drawing, NOT a photo-realistic engraving, NOT a "
+    "coloring page. Strong, clean, confident black outlines define every shape. Inside the shapes the shading "
+    "is graphic and decorative: rows of parallel hatching lines, short pull strokes set in patterns, and small "
+    "stipple dots, with plenty of clear white areas between them. Simplified, stylized forms with ornamental "
+    "details such as curls, scallops, swirls and petal or feather patterns; a slightly symmetrical, balanced design. "
+    "The subject stands on its own on a pure white background with only a small decorative accent around it "
+    "(a few leaves, swirls, stars, dots or a simple ground line). No realistic background scenery, no forest, "
+    "jungle, clouds or landscape filling the page. If the subject is a scene or landscape, stylize it and contain "
+    "it inside a simple circle or arch shape with a clean edge. "
+    "No soft gradients, no realistic 3D volume, no photographic lighting, no grey wash. "
+    "No solid black areas bigger than a small spot, no wood texture, no brown or sepia, no color, no text, "
+    "no signature, no frame. The subject is large and centered, filling about 85% of the page. "
+    "High contrast, sharp, print-ready, black and white only, portrait 3:4."
 )
 
 LEVEL = {
-    "Easy": "Beginner level: clear shapes and simple shading in three tones (light, medium, dark).",
-    "Medium": "Intermediate level: shading in four or five tones, with texture strokes.",
-    "Advanced": "Advanced level: rich detail, fine texture strokes and a full range of tones.",
+    "Easy": "Beginner level: bold simple shapes, few details, light decorative hatching.",
+    "Medium": "Intermediate level: more ornamental detail and hatching patterns, still lots of white space.",
+    "Advanced": "Advanced level: rich ornamental detail and dense hatching patterns, every area still clear and readable.",
 }
 
 
@@ -96,19 +97,18 @@ def main(out):
     assert len(BOOK_NEW) == 20 and len(NEW_BONUS) == 30
     batches = [
         ("BATCH_1_NEW_BOOK_DESIGNS", "20 new designs for the book (each replaces a coloring-page design)",
-         [(f"#N{i:02d} {t} [{lvl}]  (takes the place of book pattern {n})", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#N{i:02d} {t} [{lvl}]  (takes the place of book pattern {n})", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (n, t, lvl, d) in enumerate(BOOK_NEW, 1)]),
         ("BATCH_2_NEW_BONUS", "New bonus designs 1-24",
-         [(f"#B{i:02d} {t} [{lvl}]", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#B{i:02d} {t} [{lvl}]", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[:24], 1)]),
         ("BATCH_3_NEW_BONUS", "New bonus designs 25-30",
-         [(f"#B{i:02d} {t} [{lvl}]", f"Pyrography drawing of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#B{i:02d} {t} [{lvl}]", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[24:], 25)]),
     ]
     md = ["# 50 new design prompts: 20 for the book + 30 for the bonus\n",
           "Settings in Flow: portrait 3:4, highest resolution (2K or 4K). No reference image needed.\n",
-          "If a result is still too plain, reply: *Add much more shading: stippling and hatching on every part, "
-          "deeper shadows, keep the highlights white.*\n",
+          "If a result is still too plain, reply: *Add more decorative hatching inside the shapes, keep the bold outlines and the white background.*\n",
           "If it is too dark, reply: *Make it lighter: less dense hatching, no filled black shapes.*\n"]
     for fname, heading, items in batches:
         (out / f"{fname}.txt").write_text("\n\n".join(f"{h}\n{p}" for h, p in items) + "\n")

@@ -7,24 +7,26 @@ import sys
 from pathlib import Path
 
 STYLE = (
-    "Style: a detailed pyrography (wood burning) PATTERN drawn in black ink on pure white paper, "
-    "the way a pyrography artist draws a reference before burning. "
-    "Crisp outlines with varied line weight: thicker outer contours, thinner inner lines. "
-    "Show real wood-burning shading techniques in ink: stippling dots that get denser in the shadows, "
-    "hatching and cross-hatching for mid-tones, short directional pull strokes that follow the form "
-    "for fur, feathers, hair, petals, grass and bark, and small circular scribble texture for rough surfaces. "
-    "Build a full value range from bright white highlights to deep shadow with smooth, gradual transitions, "
-    "so it looks three-dimensional. Leave the highlights white. "
-    "The darkest areas are made of dense lines and dots, never one flat solid black fill. "
-    "No wood texture background, no brown or sepia, no color, no grey wash, no frame, no text, no signature. "
-    "The subject is large and centered, filling about 90% of the page on a white background. "
-    "High contrast, sharp, print-ready, black and white only, 4K, portrait 3:4."
+    "Style: a STYLIZED decorative pyrography pattern, a bold black ink design made for wood burning, like a "
+    "tattoo flash or linocut illustration. NOT a realistic drawing, NOT a photo-realistic engraving, NOT a "
+    "coloring page. Strong, clean, confident black outlines define every shape. Inside the shapes the shading "
+    "is graphic and decorative: rows of parallel hatching lines, short pull strokes set in patterns, and small "
+    "stipple dots, with plenty of clear white areas between them. Simplified, stylized forms with ornamental "
+    "details such as curls, scallops, swirls and petal or feather patterns; a slightly symmetrical, balanced design. "
+    "The subject stands on its own on a pure white background with only a small decorative accent around it "
+    "(a few leaves, swirls, stars, dots or a simple ground line). No realistic background scenery, no forest, "
+    "jungle, clouds or landscape filling the page. If the subject is a scene or landscape, stylize it and contain "
+    "it inside a simple circle or arch shape with a clean edge. "
+    "No soft gradients, no realistic 3D volume, no photographic lighting, no grey wash. "
+    "No solid black areas bigger than a small spot, no wood texture, no brown or sepia, no color, no text, "
+    "no signature, no frame. The subject is large and centered, filling about 85% of the page. "
+    "High contrast, sharp, print-ready, black and white only, portrait 3:4."
 )
 
 LEVEL = {
-    "Easy": "Beginner level: bold clear outlines and soft, simple shading in three tones (light, medium, dark).",
-    "Medium": "Intermediate level: clear outlines and shading in four or five tones, with texture strokes.",
-    "Advanced": "Advanced level: rich detail, fine texture strokes and a full range of tones.",
+    "Easy": "Beginner level: bold simple shapes, few details, light decorative hatching.",
+    "Medium": "Intermediate level: more ornamental detail and hatching patterns, still lots of white space.",
+    "Advanced": "Advanced level: rich ornamental detail and dense hatching patterns, every area still clear and readable.",
 }
 
 # (title, level, subject)
@@ -86,7 +88,7 @@ BONUS = [
 
 
 def prompt(title, level, subject):
-    return f"Pyrography tracing pattern of {subject}. {LEVEL[level]} {STYLE}"
+    return f"Stylized pyrography pattern of {subject}. {LEVEL[level]} {STYLE}"
 
 
 def main(out):
