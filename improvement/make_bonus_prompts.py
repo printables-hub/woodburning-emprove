@@ -7,26 +7,23 @@ import sys
 from pathlib import Path
 
 STYLE = (
-    "Style: a STYLIZED decorative pyrography pattern, a bold black ink design made for wood burning, like a "
-    "tattoo flash or linocut illustration. NOT a realistic drawing, NOT a photo-realistic engraving, NOT a "
-    "coloring page. Strong, clean, confident black outlines define every shape. Inside the shapes the shading "
-    "is graphic and decorative: rows of parallel hatching lines, short pull strokes set in patterns, and small "
-    "stipple dots, with plenty of clear white areas between them. Simplified, stylized forms with ornamental "
-    "details such as curls, scallops, swirls and petal or feather patterns; a slightly symmetrical, balanced design. "
-    "The subject stands on its own on a pure white background with only a small decorative accent around it "
-    "(a few leaves, swirls, stars, dots or a simple ground line). No realistic background scenery, no forest, "
-    "jungle, clouds or landscape filling the page. If the subject is a scene or landscape, stylize it and contain "
-    "it inside a simple circle or arch shape with a clean edge. "
-    "No soft gradients, no realistic 3D volume, no photographic lighting, no grey wash. "
-    "No solid black areas bigger than a small spot, no wood texture, no brown or sepia, no color, no text, "
-    "no signature, no frame. The subject is large and centered, filling about 85% of the page. "
-    "High contrast, sharp, print-ready, black and white only, portrait 3:4."
+    "Style: a classic black pen-and-ink wildlife illustration made as a pyrography (wood burning) tracing "
+    "template, in a traditional engraving / etching style. Realistic, accurate anatomy and natural poses. "
+    "The subject is shown in a small piece of its natural habitat (rocks, grass, branches, water or pine trees) "
+    "arranged as a vignette that fades out softly to white paper at the edges, with no border or frame. "
+    "Fine, crisp, continuous ink lines; texture and tone built only from line work: hatching and cross-hatching "
+    "that follow the form, short fur and feather strokes, bark and rock texture, and light stippling. "
+    "Light and airy overall: most of the page stays white and every line is clearly visible and easy to trace; "
+    "darker areas are made of closer lines, never solid black fills. "
+    "No grey wash, no soft airbrushed gradients, no color, no brown or sepia, no wood texture, no text, "
+    "no signature. Subject large and centered, the whole vignette filling about 90% of the page. "
+    "High contrast, sharp, print-ready, black ink on white, portrait 3:4."
 )
 
 LEVEL = {
-    "Easy": "Beginner level: bold simple shapes, few details, light decorative hatching.",
-    "Medium": "Intermediate level: more ornamental detail and hatching patterns, still lots of white space.",
-    "Advanced": "Advanced level: rich ornamental detail and dense hatching patterns, every area still clear and readable.",
+    "Easy": "Simple version: clear outlines and light, open line shading with few details.",
+    "Medium": "Moderate detail: clear outlines with hatching and texture strokes.",
+    "Advanced": "High detail: fine hatching, cross-hatching and rich texture, still light and traceable.",
 }
 
 # (title, level, subject)
@@ -36,8 +33,8 @@ BONUS = [
     ("Grizzly Catching Salmon", "Advanced", "a grizzly bear standing in a waterfall catching a leaping salmon, splashing water and rocks"),
     ("Bull Moose in the Marsh", "Medium", "a bull moose with wide antlers standing in a marsh among tall reeds, pine trees behind"),
     ("Sleeping Fox", "Easy", "a red fox curled up asleep with its bushy tail wrapped over its nose, a few fallen leaves around"),
-    ("Eagle over the Lake", "Advanced", "a bald eagle in flight with wings spread wide over a calm mountain lake with pine trees"),
-    ("Mountain Goat", "Medium", "a mountain goat with a shaggy coat standing on a rocky cliff edge, distant peaks behind"),
+    ("Eagle Landing", "Advanced", "a bald eagle landing on a broken tree snag with wings raised and talons out, a river bend far below"),
+    ("Mountain Goat and Kid", "Medium", "a mountain goat mother and her kid grazing in an alpine meadow with wildflowers"),
     ("Curious Raccoon", "Medium", "a raccoon peeking out of a hollow log, with ferns and mushrooms around the log"),
     ("Chickadee on a Pine Branch", "Easy", "a small chickadee bird perched on a pine branch with two pinecones"),
     ("Mallards in the Cattails", "Medium", "a pair of mallard ducks swimming among cattails with gentle ripples on the water"),
@@ -88,7 +85,7 @@ BONUS = [
 
 
 def prompt(title, level, subject):
-    return f"Stylized pyrography pattern of {subject}. {LEVEL[level]} {STYLE}"
+    return f"Pen-and-ink pyrography tracing template of {subject}. {LEVEL[level]} {STYLE}"
 
 
 def main(out):

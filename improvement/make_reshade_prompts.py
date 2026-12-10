@@ -8,33 +8,30 @@ import sys
 from pathlib import Path
 
 STYLE = (
-    "Style: a STYLIZED decorative pyrography pattern, a bold black ink design made for wood burning, like a "
-    "tattoo flash or linocut illustration. NOT a realistic drawing, NOT a photo-realistic engraving, NOT a "
-    "coloring page. Strong, clean, confident black outlines define every shape. Inside the shapes the shading "
-    "is graphic and decorative: rows of parallel hatching lines, short pull strokes set in patterns, and small "
-    "stipple dots, with plenty of clear white areas between them. Simplified, stylized forms with ornamental "
-    "details such as curls, scallops, swirls and petal or feather patterns; a slightly symmetrical, balanced design. "
-    "The subject stands on its own on a pure white background with only a small decorative accent around it "
-    "(a few leaves, swirls, stars, dots or a simple ground line). No realistic background scenery, no forest, "
-    "jungle, clouds or landscape filling the page. If the subject is a scene or landscape, stylize it and contain "
-    "it inside a simple circle or arch shape with a clean edge. "
-    "No soft gradients, no realistic 3D volume, no photographic lighting, no grey wash. "
-    "No solid black areas bigger than a small spot, no wood texture, no brown or sepia, no color, no text, "
-    "no signature, no frame. The subject is large and centered, filling about 85% of the page. "
-    "High contrast, sharp, print-ready, black and white only, portrait 3:4."
+    "Style: a classic black pen-and-ink wildlife illustration made as a pyrography (wood burning) tracing "
+    "template, in a traditional engraving / etching style. Realistic, accurate anatomy and natural poses. "
+    "The subject is shown in a small piece of its natural habitat (rocks, grass, branches, water or pine trees) "
+    "arranged as a vignette that fades out softly to white paper at the edges, with no border or frame. "
+    "Fine, crisp, continuous ink lines; texture and tone built only from line work: hatching and cross-hatching "
+    "that follow the form, short fur and feather strokes, bark and rock texture, and light stippling. "
+    "Light and airy overall: most of the page stays white and every line is clearly visible and easy to trace; "
+    "darker areas are made of closer lines, never solid black fills. "
+    "No grey wash, no soft airbrushed gradients, no color, no brown or sepia, no wood texture, no text, "
+    "no signature. Subject large and centered, the whole vignette filling about 90% of the page. "
+    "High contrast, sharp, print-ready, black ink on white, portrait 3:4."
 )
 
 LEVEL = {
-    "Easy": "Beginner level: bold simple shapes, few details, light decorative hatching.",
-    "Medium": "Intermediate level: more ornamental detail and hatching patterns, still lots of white space.",
-    "Advanced": "Advanced level: rich ornamental detail and dense hatching patterns, every area still clear and readable.",
+    "Easy": "Simple version: clear outlines and light, open line shading with few details.",
+    "Medium": "Moderate detail: clear outlines with hatching and texture strokes.",
+    "Advanced": "High detail: fine hatching, cross-hatching and rich texture, still light and traceable.",
 }
 
 
 # ---- 20 NEW designs for the book. Each takes the place of a 'coloring page' design
 # (book pattern number shown), which moves to the bonus file.
 BOOK_NEW = [
-    (1, "Elephant with Mandala Ear", "Medium", "an elephant head in side view with its large ear filled with a delicate mandala pattern, trunk curled up"),
+    (1, "Elephant and Calf", "Medium", "an African elephant walking with her calf close beside her, dry grass and an acacia tree"),
     (2, "Tiger Portrait", "Advanced", "a front-facing tiger portrait with bold stripes drawn as shaded fur strokes and intense eyes"),
     (3, "Panda with Bamboo", "Easy", "a giant panda sitting and eating a bamboo stalk, bamboo leaves around it"),
     (4, "Penguin and Chick", "Easy", "an emperor penguin standing on the ice with a fluffy chick at its feet"),
@@ -63,7 +60,7 @@ NEW_BONUS = [
     ("Red-tailed Hawk", "Medium", "a red-tailed hawk perched on a bare branch, looking sideways with sharp eyes"),
     ("Busy Beaver", "Medium", "a beaver carrying a branch beside its dam of sticks on a calm pond"),
     ("Sea Otter", "Easy", "a sea otter floating on its back holding a shell on its belly, gentle ripples around"),
-    ("Mother Bear and Cubs", "Advanced", "a mother bear walking along a riverbank with two cubs following her, pine trees behind"),
+    ("Bear Den", "Advanced", "a black bear mother resting at the mouth of a rocky den while two cubs play in the grass in front"),
     ("Pheasant in the Grass", "Medium", "a ring-necked pheasant walking through tall autumn grass"),
     ("Wild Turkey", "Medium", "a wild turkey strutting with its tail fully fanned"),
     ("Lynx Portrait", "Advanced", "a front-facing lynx portrait with long ear tufts and a thick ruff, snowflakes falling"),
@@ -97,18 +94,18 @@ def main(out):
     assert len(BOOK_NEW) == 20 and len(NEW_BONUS) == 30
     batches = [
         ("BATCH_1_NEW_BOOK_DESIGNS", "20 new designs for the book (each replaces a coloring-page design)",
-         [(f"#N{i:02d} {t} [{lvl}]  (takes the place of book pattern {n})", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#N{i:02d} {t} [{lvl}]  (takes the place of book pattern {n})", f"Pen-and-ink pyrography tracing template of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (n, t, lvl, d) in enumerate(BOOK_NEW, 1)]),
         ("BATCH_2_NEW_BONUS", "New bonus designs 1-24",
-         [(f"#B{i:02d} {t} [{lvl}]", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#B{i:02d} {t} [{lvl}]", f"Pen-and-ink pyrography tracing template of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[:24], 1)]),
         ("BATCH_3_NEW_BONUS", "New bonus designs 25-30",
-         [(f"#B{i:02d} {t} [{lvl}]", f"Stylized pyrography pattern of {d}. {LEVEL[lvl]} {STYLE}")
+         [(f"#B{i:02d} {t} [{lvl}]", f"Pen-and-ink pyrography tracing template of {d}. {LEVEL[lvl]} {STYLE}")
           for i, (t, lvl, d) in enumerate(NEW_BONUS[24:], 25)]),
     ]
     md = ["# 50 new design prompts: 20 for the book + 30 for the bonus\n",
           "Settings in Flow: portrait 3:4, highest resolution (2K or 4K). No reference image needed.\n",
-          "If a result is still too plain, reply: *Add more decorative hatching inside the shapes, keep the bold outlines and the white background.*\n",
+          "If a result is still too plain, reply: *Add more fine hatching and texture lines, keep it light and keep the edges fading to white.*\n",
           "If it is too dark, reply: *Make it lighter: less dense hatching, no filled black shapes.*\n"]
     for fname, heading, items in batches:
         (out / f"{fname}.txt").write_text("\n\n".join(f"{h}\n{p}" for h, p in items) + "\n")
