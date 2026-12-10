@@ -1,0 +1,455 @@
+IF THE RESULT IS STILL TOO DARK, reply in the same chat:
+Make it lighter: thinner lines, half as much hatching, no filled black shapes. Keep the outlines.
+
+#01  Page 1  luna-moth  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A luna moth seen from above with long trailing hind-wing tails, simple wing veins and eye spots, feathery antennae. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#02  Page 3  mushroom-trio  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: Three toadstool mushrooms of different heights growing from a mossy patch with a few grass blades. Show gills under the caps with simple lines and a few dots on the caps; no dark background. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#03  Page 5  cabin-under-the-stars  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A small log cabin with a glowing window among pine trees on a snowy hill, a crescent moon and a few outlined stars above. The sky stays white: show stars as small outlined star shapes, not a black night sky. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#04  Page 7  moon-witch  [Medium]
+ACTION: REPLACE (witch theme (reviews: 'creepy', 'not a fan of witches')) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A hummingbird hovering and sipping from trumpet flowers, with a few leaves and vines. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#05  Page 9  swirl-butterfly  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A butterfly with open wings decorated with flowing swirl and curl patterns, a few small dots and swirls around it. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#06  Page 11  lotus-knot-mandala  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A symmetrical mandala of lotus petals and interlaced knot work, open line patterns with white space inside each petal. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#07  Page 13  loyal-dog  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing portrait of a friendly Labrador/pit-bull-type dog with soft eyes. Fur shown with short directional strokes; the dark coat becomes light hatching, not solid black. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#08  Page 15  dragon-face  [Advanced]
+ACTION: REPLACE (duplicate (4 dragons)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A white-tailed deer buck with full antlers standing in a forest clearing, ferns at its feet. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#09  Page 17  sunburst-butterfly  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A butterfly with detailed wing patterns and a fan of thin sunburst rays behind it, a few small stars. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#10  Page 21  witch-hat  [Easy]
+ACTION: REPLACE (witch theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A sea turtle swimming, with a simple patterned shell and a few gentle wave lines and bubbles. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#11  Page 23  sailing-ship  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A three-masted tall ship with full sails on rolling waves, rigging lines and a few seagulls. Waves drawn as curling lines, no dark sea. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#12  Page 25  enchanted-forest-path  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A winding path through an arch of tall trees with twisting roots and hanging branches, light coming from the far end. Trees drawn with bark lines, background left white. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#13  Page 27  all-seeing-eye  [Medium]
+ACTION: REPLACE (occult eye (reviews: 'creepy')) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A horse head with a long flowing mane, side view, gentle expression. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#14  Page 29  forest-spirit  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A kind, smiling old tree spirit with a long beard of roots and leafy branches for hair, friendly and gentle, not spooky. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#15  Page 31  mermaid  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A mermaid swimming upward with flowing hair, scaled tail and fins, surrounded by curling wave swirls and a few bubbles. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#16  Page 33  dragonfly  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A dragonfly seen from above with four open wings showing a simple vein pattern, slim segmented body. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#17  Page 35  crocodile-eye  [Easy]
+ACTION: REPLACE (too dark and niche) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A rabbit sitting among wildflowers and grass, ears up. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#18  Page 37  witch-with-starry-hat  [Easy]
+ACTION: REPLACE (witch theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A hedgehog walking with a few autumn leaves and a small mushroom beside it. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#19  Page 39  fox-face  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing fox face with large pointed ears, fur shown with short lines, bright friendly eyes. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#20  Page 41  sun-goddess  [Easy]
+ACTION: REPLACE (nude figure, not family friendly) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A single open rose with a stem and leaves. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#21  Page 43  little-witch  [Easy]
+ACTION: REPLACE (witch theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A large sunflower with open petals and a seed head, two leaves on the stem. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#22  Page 45  sun-and-moon  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A crescent moon with a calm face inside a round sun mandala of rays and simple patterns. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#23  Page 47  celestial-ibex  [Medium]
+ACTION: REPLACE (duplicate (2 stags)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A wolf sitting on a rock under a full moon, calm and friendly expression, pine trees behind. The moon is an outlined circle, the sky stays white. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#24  Page 49  sunburst-tulip  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A single tulip with two leaves and a fan of thin sunburst rays behind it. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#25  Page 51  bee  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A honeybee seen from above with open wings showing veins, striped body drawn as outlines, a few small dots around it. No dark background. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#26  Page 53  witch-hat-and-broom  [Medium]
+ACTION: REPLACE (witch theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A bouquet of wildflowers and lavender tied with a ribbon bow. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#27  Page 55  owl-with-halo  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing owl with spread wings and large round eyes, feathers drawn as layered scallop lines, a thin circle halo behind the head. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#28  Page 57  potion-bottles  [Medium]
+ACTION: REPLACE (potion/occult theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A lighthouse on rocks with gentle waves and a few seagulls. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#29  Page 59  lotus-face  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A serene face with closed eyes emerging from the center of a large open lotus flower, petals drawn with simple vein lines. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#30  Page 61  moon-bear  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing bear head with a small crescent moon on its forehead, fur shown with short strokes. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#31  Page 63  sun-face  [Medium]
+ACTION: REPLACE (duplicate (3 sun faces)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A rustic barn with a wooden fence and a leafy tree beside it. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#32  Page 65  mirror-frame  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A decorative oval frame of leaves and scrolls with an EMPTY white center, so the reader can write a family name inside. Remove the mirror and all color. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#33  Page 67  hooded-swordsman  [Advanced]
+ACTION: REPLACE (dark theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A mountain lake with pine trees on the shore, mountains behind and a canoe on the water. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#34  Page 69  star-mandala  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A symmetrical star-shaped mandala with layered petals and simple geometric patterns, plenty of white space. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#35  Page 71  eagle-portrait  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing bald eagle head and chest, feathers drawn as layered lines, sharp hooked beak. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#36  Page 73  forest-ghost  [Easy]
+ACTION: REPLACE (ghost (reviews: 'creepy')) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A round wreath of leaves and small flowers with an EMPTY white center for a family name. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#37  Page 75  octopus  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: An octopus with curling tentacles spread out, suckers drawn as small circles, a few bubbles. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#38  Page 77  chain-knot  [Easy]
+ACTION: REPLACE (abstract, buyers skip it) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A dog paw print inside a heart shape, with small leaves around it. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#39  Page 79  dagger-and-star  [Easy]
+ACTION: REPLACE (weapon/dark theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A cup of coffee with steam swirls and a few coffee beans. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#40  Page 81  star-cat  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing cat portrait with big eyes and whiskers, a few small stars around the head, fur drawn with short lines. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#41  Page 83  sunflower-sun-face  [Easy]
+ACTION: REPLACE (duplicate (3 sun faces)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A pine branch with two pinecones. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#42  Page 85  mirror-frame-2  [Easy]
+ACTION: REPLACE (duplicate (2 mirror frames)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: An ornate round monogram frame of vines with an EMPTY center for one initial letter. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#43  Page 87  winged-unicorn  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A winged unicorn rearing up, flowing mane and tail, feathered wings, a few small stars. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#44  Page 89  moonlit-village  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A small village of cottages on rolling hills under a crescent moon and outlined stars. Keep the sky white; no black night. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#45  Page 91  dragon  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A dragon head and coiling neck in side view, horns, scales drawn as overlapping lines, open but not scary expression. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#46  Page 93  moon-and-stars-mandala  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A crescent moon and stars inside a detailed round mandala border of repeating patterns, open line work. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#47  Page 95  butterfly-in-bloom  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A butterfly resting among many flowers and leaves, each petal outlined with light vein lines. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#48  Page 97  forest-cabin  [Easy]
+ACTION: REPLACE (duplicate (4 cabins)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: Oak leaves with acorns on a small branch. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#49  Page 99  tulip-2  [Medium]
+ACTION: REPLACE (duplicate (2 tulips)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A koi fish swimming between lotus pads, scales drawn as simple overlapping lines. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#50  Page 101  dragon-eye  [Medium]
+ACTION: REPLACE (too dark, 4th dragon) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A mother elephant and baby elephant walking, side view. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#51  Page 103  masked-hood  [Easy]
+ACTION: REPLACE (dark theme) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A single long feather with fine barbs. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#52  Page 105  tree-of-life  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A tree of life with spreading branches and roots that mirror each other inside a circle, leaves drawn as outlines. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. Keep the round shape of the design, with a single thin clean outline circle. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#53  Page 107  owl-2  [Medium]
+ACTION: REPLACE (duplicate (2 owls)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A cardinal bird perched on a snowy branch with a few berries. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#54  Page 109  starry-night-village  [Medium]
+ACTION: REPLACE (duplicate (4 cabins/villages)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A trout jumping out of a river with a fishing fly above it and reeds on the bank. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#55  Page 111  leaping-stag  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A stag leaping with antlers and legs stretched, a few leaves and grass lines below. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#56  Page 113  dragonfly-duplicate  [Easy]
+ACTION: REPLACE (exact duplicate of page 33) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A squirrel sitting up and holding an acorn, bushy tail curled behind. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#57  Page 115  tabby-cat  [Medium]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing tabby cat portrait, tabby stripes drawn as light line strokes, not dark fills. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#58  Page 117  moonlit-tree  [Medium]
+ACTION: REPLACE (dead tree, gloomy) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A hot air balloon floating over rolling hills with a few clouds. Moderate detail: clear outlines with some texture lines for fur, feathers or petals. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#59  Page 119  bear-silhouette  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing bear head in bold tribal style. Turn the solid black areas into outlined shapes with white inside, so it can be traced. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#60  Page 121  butterfly-with-flowers  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A butterfly with open wings and small flowers on each side. Wings drawn as outlined shapes, not filled black. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#61  Page 123  tribal-butterfly  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A tribal-style butterfly with curling wing tips. Keep the shapes but draw them as outlines instead of solid black. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#62  Page 125  roaring-lion  [Easy]
+ACTION: REPLACE (duplicate (2 lions)) - make a NEW image, no reference needed.
+
+Pyrography tracing template. Subject: A mountain landscape with a rising sun, a few pine trees and a winding river. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#63  Page 127  lion  [Advanced]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing lion with a big flowing mane drawn as curling locks, calm strong expression. Rich detail with fine texture lines and hatching, but every area still clearly readable as lines. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#64  Page 129  eagle-head  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A front-facing eagle head in bold tribal style with small flowers on top. Turn solid black areas into outlined shapes. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
+
+----------------------------------------------------------------------
+
+#65  Page 131  tribal-dragon  [Easy]
+ACTION: KEEP - upload the old image as reference, then paste this prompt.
+
+Use the attached image only as a reference for the subject and composition. Redraw it as a pyrography tracing template. Subject: A coiled tribal-style dragon. Turn the solid black shapes into clean outlines with white inside. Simple design with few lines and large open shapes, almost no shading, for a first-time beginner. Style: clean black ink line art on a pure white background, like a printed wood-burning pattern. Bold continuous outlines for the main shapes, thin lines for inner details. Shading only with light, sparse hatching or small stipple dots, so less than one fifth of the page is ink. No solid black areas, no dark background, no grey wash, no gradients, no wood texture, no brown or sepia color, no glow, no burn marks, no text, no signature. No circular frame or border: the subject stands on white, centered, filling about 85% of the page. High contrast, sharp lines, print-ready, black and white only, 4K, portrait 3:4.
