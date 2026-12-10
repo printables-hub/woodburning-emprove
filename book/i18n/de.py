@@ -1036,4 +1036,10 @@ STRINGS = {
         'Bonus',
     '{0}{1}. {2}  ·  {3}  ·  personal use only':
         '{0}{1}. {2}  ·  {3}  ·  nur für den privaten Gebrauch',
+    'Digital version + {0} bonus designs':
+        'Digitale Version + {0} Bonusmotive',
+    'Scan this code to get the digital version of every pattern in this book, plus {0} bonus designs.':
+        'Scanne diesen Code für die digitale Version aller Vorlagen in diesem Buch, dazu {0} Bonusmotive.',
+    '<b>Scan here for the digital version and the {0} bonus designs:</b>':
+        '<b>Hier scannen für die digitale Version und die {0} Bonusmotive:</b>',
 }

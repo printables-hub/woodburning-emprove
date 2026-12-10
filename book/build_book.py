@@ -524,11 +524,11 @@ class Book:
             pg.para(t, style, gap=8)
 
     def p_freepdf(self, pg):
-        pg.h1(T("Don't cut up your book"), T("Free printable patterns"))
+        pg.h1(T("Don't cut up your book"), T("Digital version + {0} bonus designs").format(len(self.bonus)))
         pg.para(T("Every pattern in this book is also available as a <b>printable PDF</b>. Print a pattern at any "
                 "size, as many times as you like, and keep this book whole for reference."))
         pg.para(T('<b>Bonus:</b> the download also includes {0} extra wildlife and practice designs that are not printed in this book.').format(len(self.bonus)) if self.bonus else T("<b>Bonus:</b> the download also includes extra designs that are not printed in this book."))
-        pg.para(T("Scan the code with your phone camera to download it:"))
+        pg.para(T("<b>Scan here for the digital version and the {0} bonus designs:</b>").format(len(self.bonus)))
         if self.qr:
             pg.c.drawImage(self.qr, W / 2 - 1.1 * inch, pg.y - 2.3 * inch, 2.2 * inch, 2.2 * inch,
                            preserveAspectRatio=True)
@@ -1124,10 +1124,9 @@ class Book:
             tx = cx + 0.25 * inch + qs + 0.25 * inch
             ty = pg.y
             pg.y -= 0.3 * inch
-            pg.para("<b>" + T("Free printable patterns") + "</b>", ParagraphStyle("qh", parent=S["h2"], fontSize=16, leading=20),
+            pg.para("<b>" + T("Digital version + {0} bonus designs").format(len(self.bonus)) + "</b>", ParagraphStyle("qh", parent=S["h2"], fontSize=16, leading=20),
                     x=tx, w=cx + cw - tx - 0.2 * inch, gap=6)
-            pg.para(T("Scan the code with your phone camera to download every pattern in this book, plus the bonus "
-                      "designs, as a printable PDF."), ParagraphStyle("qt", parent=S["small"], fontSize=12, leading=16),
+            pg.para(T("Scan this code to get the digital version of every pattern in this book, plus {0} bonus designs.").format(len(self.bonus)), ParagraphStyle("qt", parent=S["small"], fontSize=12, leading=16),
                     x=tx, w=cx + cw - tx - 0.2 * inch)
             pg.y = ty - box_h - 16
         self.p_copyright(pg, at_y=False, style="fine")
@@ -1140,11 +1139,10 @@ class Book:
         pg.footer()
 
     # ------------------------------------------------ printable patterns pdf
-    def build_printable(self, name="Printable_Patterns_Free_Download.pdf"):
-        if LANG != "en":
-            name = name.replace(".pdf", f"_{LANG.upper()}.pdf")
+    def build_printable(self, name="Printable_Patterns_and_Bonus_Designs.pdf"):
+        """One download for every edition: the pages are pictures, so the only text is the number."""
         c = canvas.Canvas(str(self.out / name), pagesize=(W, H), initialFontName="Serif")
-        c.setTitle(T("{0}: printable patterns").format(TITLE))
+        c.setTitle("Printable patterns and bonus designs")
         small = self.out / ".printable"
         small.mkdir(exist_ok=True)
         for it in self.items + self.bonus:
@@ -1162,7 +1160,7 @@ class Book:
             c.drawImage(it_img, (W - iw) / 2, m + 14 + (bh - ih) / 2, iw, ih)
             c.setFont("Sans", 8.5)
             c.setFillColor(GREY)
-            c.drawCentredString(W / 2, 0.35 * inch, T('{0}{1}. {2}  ·  {3}  ·  personal use only').format(T('Bonus') + ' ' if str(it['n']).startswith('B') else '', it['n'], it['title'], TITLE))
+            c.drawCentredString(W / 2, 0.35 * inch, f"Bonus {str(it['n'])[1:]}" if str(it['n']).startswith('B') else str(it['n']))
             c.showPage()
         c.save()
         return self.out / name
@@ -1182,7 +1180,7 @@ if __name__ == "__main__":
     b = Book(a.patterns_folder, a.qr, a.output_folder, a.bonus_folder)
     path, n = b.build()
     print(f"interior: {path} ({n} pages)")
-    if not a.no_printable:
+    if not a.no_printable and a.lang == "en":   # the printable is the same for every language
         print(f"printable: {b.build_printable()}")
     if a.harvest:
         Path(a.harvest).write_text(json.dumps(list(SEEN), ensure_ascii=False, indent=1))
