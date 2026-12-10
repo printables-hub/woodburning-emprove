@@ -24,12 +24,13 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph, Table, TableStyle
 
 sys.path.insert(0, str(Path(__file__).parent))
-from patterns import KINDS, LEVEL_INFO, LEVELS, PATTERNS  # noqa: E402
+from patterns import BONUS_FROM_BOOK, KINDS, LEVEL_INFO, LEVELS, PATTERNS  # noqa: E402
 
 # ---------------------------------------------------------------- settings
 TITLE = "Wood Burning Patterns"
-SUBTITLE = "65 Shaded Pyrography Templates with a Step-by-Step Burn Guide for Every Design"
-TAGLINE = "Beginner Guide · Practice Pages · Easy to Advanced"
+SUBTITLE = "50 Shaded Pyrography Templates with a Step-by-Step Burn Guide for Every Design"
+TARGET_PAGES = 131
+TAGLINE = "Beginner Guide · Practice Pages · Easy to Advanced · Free Printable Bonus Designs"
 AUTHOR = ""          # put your author / brand name here
 YEAR = "2026"
 
@@ -349,13 +350,17 @@ class Book:
         self.qr = None if qr == "-" else qr
         files = {re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name).group(1): f
                  for f in Path(pat_dir).iterdir() if re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name)}
-        self.items = []
+        self.items, self.bonus = [], []
         for lvl in LEVELS:
             for pid, (title, level, kind, tip) in PATTERNS.items():
                 if level == lvl:
-                    self.items.append(dict(id=pid, title=title, level=level, kind=kind, tip=tip, src=files[pid]))
+                    d = dict(id=pid, title=title, level=level, kind=kind, tip=tip, src=files[pid])
+                    (self.bonus if pid in BONUS_FROM_BOOK else self.items).append(d)
         for i, it in enumerate(self.items, 1):
             it["n"] = i
+        for i, it in enumerate(self.bonus, 1):
+            it["n"] = f"B{i}"
+        for it in self.items + self.bonus:
             it["img"] = prep_image(it["src"], self.cache / f"{it['id']}.jpg", 7.05, 9.3)
 
     # -- page plan: list of (kind, payload); numbers known before drawing
@@ -373,12 +378,13 @@ class Book:
                 if it["level"] == lvl:
                     P.append(("guide", it))
                     P.append(("pattern", it))
-        P.append(("index", 0))
-        P.append(("index", 1))
-        P.append(("index", 2))
+        for k in range(-(-len(self.items) // 25)):
+            P.append(("index", k))
         P.append(("thanks", None))
-        if len(P) % 2:
-            P.append(("notes", None))
+        while len(P) < TARGET_PAGES:
+            P.insert(len(P) - 1, ("notes", None))
+        if len(P) > TARGET_PAGES:
+            print(f"WARNING: {len(P)} pages, more than the target of {TARGET_PAGES}")
         self.pages = P
         self.where = {}
         for i, (k, v) in enumerate(P, 1):
@@ -439,6 +445,7 @@ class Book:
         pg.h1("Don't cut up your book", "Free printable patterns")
         pg.para("Every pattern in this book is also available as a <b>printable PDF</b>. Print a pattern at any "
                 "size, as many times as you like, and keep this book whole for reference.")
+        pg.para("<b>Bonus:</b> the download also includes extra designs that are not printed in this book.")
         pg.para("Scan the code with your phone camera to download it:")
         if self.qr:
             pg.c.drawImage(self.qr, W / 2 - 1.1 * inch, pg.y - 2.3 * inch, 2.2 * inch, 2.2 * inch,
@@ -1033,7 +1040,7 @@ class Book:
         c.setTitle(f"{TITLE}: printable patterns")
         small = self.out / ".printable"
         small.mkdir(exist_ok=True)
-        for it in self.items:
+        for it in self.items + self.bonus:
             dst = small / f"{it['id']}.jpg"
             if not dst.exists():
                 im = Image.open(it["img"])
@@ -1048,7 +1055,7 @@ class Book:
             c.drawImage(it_img, (W - iw) / 2, m + 14 + (bh - ih) / 2, iw, ih)
             c.setFont("Sans", 8.5)
             c.setFillColor(GREY)
-            c.drawCentredString(W / 2, 0.35 * inch, f"{it['n']}. {it['title']}  ·  {TITLE}  ·  personal use only")
+            c.drawCentredString(W / 2, 0.35 * inch, f"{'Bonus ' if str(it['n']).startswith('B') else ''}{it['n']}. {it['title']}  ·  {TITLE}  ·  personal use only")
             c.showPage()
         c.save()
         return self.out / name

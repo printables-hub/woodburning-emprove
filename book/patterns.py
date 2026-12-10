@@ -283,3 +283,11 @@ KINDS = {
         ],
     },
 }
+
+# Designs moved out of the printed book (131-page limit) into the digital bonus pack.
+BONUS_FROM_BOOK = [
+    "ae932cf6", "fea850e1", "06883a5b", "2e0a30c6",            # advanced
+    "a7426923", "cfe78d65", "ed40b9b2", "15582970", "5ff64a7c",
+    "198420ca", "f86c21f2", "a1036ca0", "104cd291",            # medium
+    "3152be88", "d9f5a6ca",                                    # easy
+]
