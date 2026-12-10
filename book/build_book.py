@@ -24,12 +24,12 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph, Table, TableStyle
 
 sys.path.insert(0, str(Path(__file__).parent))
-from patterns import BONUS_FROM_BOOK, KINDS, LEVEL_INFO, LEVELS, PATTERNS  # noqa: E402
+from patterns import KINDS, LEVEL_INFO, LEVELS, ORIGINAL_ORDER, PATTERNS  # noqa: E402
 
 # ---------------------------------------------------------------- settings
 TITLE = "Wood Burning Patterns"
-SUBTITLE = "50 Shaded Pyrography Templates with a Step-by-Step Burn Guide for Every Design"
-TARGET_PAGES = 131
+SUBTITLE = "65 Shaded Pyrography Templates with a Step-by-Step Burn Guide for Every Design"
+TARGET_PAGES = 150
 TAGLINE = "Beginner Guide · Practice Pages · Easy to Advanced · Free Printable Bonus Designs"
 AUTHOR = ""          # put your author / brand name here
 YEAR = "2026"
@@ -350,12 +350,10 @@ class Book:
         self.qr = None if qr == "-" else qr
         files = {re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name).group(1): f
                  for f in Path(pat_dir).iterdir() if re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name)}
-        self.items, self.bonus = [], []
-        for lvl in LEVELS:
-            for pid, (title, level, kind, tip) in PATTERNS.items():
-                if level == lvl:
-                    d = dict(id=pid, title=title, level=level, kind=kind, tip=tip, src=files[pid])
-                    (self.bonus if pid in BONUS_FROM_BOOK else self.items).append(d)
+        self.items, self.bonus = [], []          # bonus: digital-only extras (none yet)
+        for pid, old_page in ORIGINAL_ORDER:     # same order as the original book
+            title, level, kind, tip = PATTERNS[pid]
+            self.items.append(dict(id=pid, title=title, level=level, kind=kind, tip=tip, src=files[pid]))
         for i, it in enumerate(self.items, 1):
             it["n"] = i
         for i, it in enumerate(self.bonus, 1):
@@ -365,20 +363,16 @@ class Book:
 
     # -- page plan: list of (kind, payload); numbers known before drawing
     def plan(self):
-        P = [("title", None), ("copyright", None), ("freepdf", None), ("contents", None), ("howto", None),
+        P = [("title", None), ("freepdf", None), ("contents", None), ("howto", None),
              ("tools", None), ("safety", None), ("wood", None), ("prep", None), ("transfer", None),
              ("heat", None), ("techniques", None), ("tone", None), ("firstburn", None), ("mistakes", None),
-             ("finish", None), ("practice_lines", None), ("practice_tones", None), ("heatlog", None)]
-        for lvl in LEVELS:
-            if len(P) % 2 == 0:       # divider must land on an even page (next page is odd)
-                P.append(("notes", None))
-            P.append(("divider", lvl))
-            P.append(("levelindex", lvl))
-            for it in self.items:
-                if it["level"] == lvl:
-                    P.append(("guide", it))
-                    P.append(("pattern", it))
-        for k in range(-(-len(self.items) // 25)):
+             ("finish", None), ("practice_lines", None), ("practice_tones", None)]
+        if len(P) % 2 == 0:           # burn guide must land on an even page, pattern on the odd page after it
+            P.append(("notes", None))
+        for it in self.items:
+            P.append(("guide", it))
+            P.append(("pattern", it))
+        for k in range(-(-len(self.items) // 33)):
             P.append(("index", k))
         P.append(("thanks", None))
         while len(P) < TARGET_PAGES:
@@ -425,8 +419,9 @@ class Book:
             c.setFont("Serif", 14)
             c.drawCentredString(W / 2, 1.6 * inch, AUTHOR)
 
-    def p_copyright(self, pg):
-        pg.y = H * 0.45
+    def p_copyright(self, pg, at_y=True):
+        if at_y:
+            pg.y = H * 0.45
         txt = [
             f"<b>{TITLE}</b>",
             f"Copyright © {YEAR}{' ' + AUTHOR if AUTHOR else ''}. All rights reserved.",
@@ -472,8 +467,7 @@ class Book:
             ("Fixing mistakes", w["mistakes"]), ("Finishing and sealing", w["finish"]),
             ("Part 2: Practice pages", w["practice_lines"]),
             ("Part 3: The patterns", None),
-            (f"Easy patterns (1 to {sum(i['level'] == 'Easy' for i in self.items)})", w["divider-Easy"]),
-            ("Medium patterns", w["divider-Medium"]), ("Advanced patterns", w["divider-Advanced"]),
+            (f"Patterns 1 to {len(self.items)}, each with its Burn Guide", w["guide"]),
             ("Index of all patterns", w["index"]),
         ]
         c = pg.c
@@ -505,7 +499,7 @@ class Book:
             "<b>Part 1, the beginner guide</b>, explains tools, wood, safety, transferring and the six techniques "
             "you need. Read it once before you start; come back to it any time.",
             "<b>Part 2, practice pages</b>, are drills you transfer to scrap wood to learn control and tone.",
-            f"<b>Part 3, {len(self.items)} patterns</b>, sorted from easy to advanced. Every pattern has its own "
+            f"<b>Part 3, {len(self.items)} patterns</b>, each marked Easy, Medium or Advanced with dots. Every pattern has its own "
             "<b>Burn Guide</b> on the facing page: time, wood size, which tips to use, step-by-step instructions, "
             "a pro tip, and space for your own notes and heat settings.",
         ])
@@ -920,9 +914,15 @@ class Book:
             s = min((gw - 12) / im.width, th / im.height)
             iw, ih = im.width * s, im.height * s
             c.drawImage(str(it["img"]), x + (gw - iw) / 2, y + 24 + (th - ih) / 2, iw, ih)
-            c.setFont("Sans-B", 7.5)
+            label = f"{it['n']}. {it['title']}"
+            fs = 7.5
+            while fs > 5.5 and pdfmetrics.stringWidth(label, "Sans-B", fs) > gw - 6:
+                fs -= 0.25
+            while pdfmetrics.stringWidth(label, "Sans-B", fs) > gw - 6:
+                label = label[:-2] + "…"
+            c.setFont("Sans-B", fs)
             c.setFillColor(INK)
-            c.drawCentredString(x + gw / 2, y + 13, f"{it['n']}. {it['title']}"[:34])
+            c.drawCentredString(x + gw / 2, y + 13, label)
             c.setFont("Sans", 7.5)
             c.setFillColor(GREY)
             c.drawCentredString(x + gw / 2, y + 4, f"page {it['page']}")
@@ -1006,18 +1006,18 @@ class Book:
 
     # ------------------------------------------------ back matter
     def p_index(self, pg, part):
-        per = 25
+        per = 33
         items = self.items[part * per:(part + 1) * per]
         if part == 0:
             pg.h1("Index of all patterns")
         else:
             pg.y -= 6
         if items:
-            self.thumb_grid(pg, items, 5, 5)
+            self.thumb_grid(pg, items, 6, 6)
         pg.footer()
 
     def p_thanks(self, pg):
-        pg.y = H * 0.68
+        pg.y = H * 0.84
         pg.para("Thank you", ParagraphStyle("ty", parent=S["h1"], alignment=TA_CENTER), x=W / 2 - 2.5 * inch, w=5 * inch, gap=16)
         pg.para("We hope this book helps you create pieces you are proud of, and gifts people will keep for years.",
                 "center", x=W / 2 - 2.5 * inch, w=5 * inch, gap=12)
@@ -1026,6 +1026,8 @@ class Book:
                 "center", x=W / 2 - 2.5 * inch, w=5 * inch, gap=12)
         pg.para("Happy burning!", ParagraphStyle("hb", parent=S["center"], fontName="Serif-I", fontSize=15),
                 x=W / 2 - 2.5 * inch, w=5 * inch)
+        pg.y = 4.1 * inch
+        self.p_copyright(pg, at_y=False)
         pg.footer()
 
     def p_notes(self, pg):
