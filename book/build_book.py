@@ -2,10 +2,12 @@
 """Build the full KDP interior (8.5 x 11 in, no bleed) and a printable-patterns PDF.
 
 Usage:
-    python3 build_book.py <patterns_folder> <qr_image_or_-> <output_folder>
+    python3 build_book.py <patterns_folder> <qr_image_or_-> <output_folder> [bonus_folder]
 
 The patterns folder holds the Flow images; their names end in _<8-char id>.jpg,
 which is looked up in patterns.py.
+The optional bonus folder holds extra designs (ids in BONUS_EXTRA) that only go
+into the free printable PDF.
 """
 import random
 import re
@@ -24,7 +26,7 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph, Table, TableStyle
 
 sys.path.insert(0, str(Path(__file__).parent))
-from patterns import KINDS, LEVEL_INFO, LEVELS, ORIGINAL_ORDER, PATTERNS  # noqa: E402
+from patterns import BONUS_EXTRA, KINDS, LEVEL_INFO, LEVELS, ORIGINAL_ORDER, PATTERNS, SWAPPED_OUT  # noqa: E402
 
 # ---------------------------------------------------------------- settings
 TITLE = "Wood Burning Patterns"
@@ -107,7 +109,7 @@ class Page:
         data = [[Paragraph(str(cell), S["cellb" if (header and r == 0) or ci == 0 else "cell"])
                  for ci, cell in enumerate(row)] for r, row in enumerate(rows)]
         t = Table(data, colWidths=[w * self.w for w in widths])
-        st = [("GRID", (0, 0), (-1, -1), 0.5, LIGHT), ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        st = [("FONT", (0, 0), (-1, -1), "Serif"), ("GRID", (0, 0), (-1, -1), 0.5, LIGHT), ("VALIGN", (0, 0), (-1, -1), "TOP"),
               ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 5)]
         if header:
             st.append(("BACKGROUND", (0, 0), (-1, 0), PALE))
@@ -342,18 +344,28 @@ def prep_image(src: Path, dst: Path, box_w_in: float, box_h_in: float):
 
 # ---------------------------------------------------------------- the book
 class Book:
-    def __init__(self, pat_dir, qr, out_dir):
+    def __init__(self, pat_dir, qr, out_dir, bonus_dir=None):
         self.out = Path(out_dir)
         self.out.mkdir(parents=True, exist_ok=True)
         self.cache = self.out / ".prepared"
         self.cache.mkdir(exist_ok=True)
         self.qr = None if qr == "-" else qr
-        files = {re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name).group(1): f
-                 for f in Path(pat_dir).iterdir() if re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name)}
-        self.items, self.bonus = [], []          # bonus: digital-only extras (none yet)
+        files = {}
+        for d in [pat_dir] + ([bonus_dir] if bonus_dir else []):
+            for f in Path(d).iterdir():
+                m = re.search(r"_([0-9a-f]{8})\.(jpe?g|png)$", f.name)
+                if m:
+                    files[m.group(1)] = f
+        self.items, self.bonus = [], []          # bonus: digital-only extras in the free printable
         for pid, old_page in ORIGINAL_ORDER:     # same order as the original book
             title, level, kind, tip = PATTERNS[pid]
             self.items.append(dict(id=pid, title=title, level=level, kind=kind, tip=tip, src=files[pid]))
+        if bonus_dir:
+            for pid, title in BONUS_EXTRA.items():
+                self.bonus.append(dict(id=pid, title=title, src=files[pid]))
+        for pid in SWAPPED_OUT:                  # outline designs taken out of the printed book
+            if pid in files:
+                self.bonus.append(dict(id=pid, title=PATTERNS[pid][0], src=files[pid]))
         for i, it in enumerate(self.items, 1):
             it["n"] = i
         for i, it in enumerate(self.bonus, 1):
@@ -440,7 +452,7 @@ class Book:
         pg.h1("Don't cut up your book", "Free printable patterns")
         pg.para("Every pattern in this book is also available as a <b>printable PDF</b>. Print a pattern at any "
                 "size, as many times as you like, and keep this book whole for reference.")
-        pg.para("<b>Bonus:</b> the download also includes extra designs that are not printed in this book.")
+        pg.para(f"<b>Bonus:</b> the download also includes {len(self.bonus)} extra wildlife and practice designs that are not printed in this book." if self.bonus else "<b>Bonus:</b> the download also includes extra designs that are not printed in this book.")
         pg.para("Scan the code with your phone camera to download it:")
         if self.qr:
             pg.c.drawImage(self.qr, W / 2 - 1.1 * inch, pg.y - 2.3 * inch, 2.2 * inch, 2.2 * inch,
@@ -1046,8 +1058,8 @@ class Book:
             dst = small / f"{it['id']}.jpg"
             if not dst.exists():
                 im = Image.open(it["img"])
-                im.thumbnail((1700, 2200), Image.LANCZOS)   # ~220 dpi: plenty for home printing
-                im.save(dst, quality=80, optimize=True)
+                im.thumbnail((1500, 1950), Image.LANCZOS)   # ~190 dpi: plenty for home printing
+                im.save(dst, quality=75, optimize=True)
             it_img = str(dst)
             im = Image.open(dst)
             m = 0.5 * inch
@@ -1065,7 +1077,8 @@ class Book:
 
 if __name__ == "__main__":
     pat_dir, qr, out = sys.argv[1:4]
-    b = Book(pat_dir, qr, out)
+    bonus_dir = sys.argv[4] if len(sys.argv) > 4 else None
+    b = Book(pat_dir, qr, out, bonus_dir)
     path, n = b.build()
     print(f"interior: {path} ({n} pages)")
     print(f"printable: {b.build_printable()}")
