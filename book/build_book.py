@@ -443,11 +443,7 @@ class Book:
         for it in self.items:
             P.append(("guide", it))
             P.append(("pattern", it))
-        for k in range(-(-len(self.items) // 33)):
-            P.append(("index", k))
         P.append(("thanks", None))
-        while len(P) < TARGET_PAGES:
-            P.insert(len(P) - 1, ("notes", None))
         if len(P) > TARGET_PAGES:
             print(f"WARNING: {len(P)} pages, more than the target of {TARGET_PAGES}")
         self.pages = P
@@ -528,11 +524,7 @@ class Book:
         pg.para(T("Every pattern in this book is also available as a <b>printable PDF</b>. Print a pattern at any "
                 "size, as many times as you like, and keep this book whole for reference."))
         pg.para(T('<b>Bonus:</b> the download also includes {0} extra wildlife and practice designs that are not printed in this book.').format(len(self.bonus)) if self.bonus else T("<b>Bonus:</b> the download also includes extra designs that are not printed in this book."))
-        pg.para(T("<b>Scan here for the digital version and the {0} bonus designs:</b>").format(len(self.bonus)))
-        if self.qr:
-            pg.c.drawImage(self.qr, W / 2 - 1.1 * inch, pg.y - 2.3 * inch, 2.2 * inch, 2.2 * inch,
-                           preserveAspectRatio=True)
-            pg.y -= 2.6 * inch
+        pg.para(T("<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>").format(len(self.pages)))
         pg.h = pg.y
         pg.tipbox(T("Printing tips"), T("Print on plain paper at 100% (\"actual size\") for the size shown in the book. "
                   "To fit a smaller or larger board, use the scale setting of your printer or a copy shop: "
@@ -555,7 +547,6 @@ class Book:
             (T("Part 2: Practice pages"), w["practice_lines"]),
             (T("Part 3: The patterns"), None),
             (T('Patterns 1 to {0}, each with its Burn Guide').format(len(self.items)), w["guide"]),
-            (T("Index of all patterns"), w["index"]),
         ]
         c = pg.c
         for t, n in rows:

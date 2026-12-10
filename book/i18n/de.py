@@ -1042,4 +1042,6 @@ STRINGS = {
         'Scanne diesen Code für die digitale Version aller Vorlagen in diesem Buch, dazu {0} Bonusmotive.',
     '<b>Scan here for the digital version and the {0} bonus designs:</b>':
         '<b>Hier scannen für die digitale Version und die {0} Bonusmotive:</b>',
+    '<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>':
+        '<b>Den QR-Code für die digitale Version und die Bonusmotive findest du auf der letzten Seite dieses Buches (Seite {0}).</b>',
 }
