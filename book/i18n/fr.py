@@ -1044,3 +1044,19 @@ STRINGS = {
     '<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>':
         '<b>Le QR code pour la version numérique et les motifs bonus se trouve à la dernière page de ce livre (page {0}).</b>',
 }
+
+# copyright page and two download codes
+STRINGS.update({
+    'Copyright and use':
+        'Droits d’auteur et utilisation',
+    'You may trace, transfer and burn the patterns in this book for personal projects and for gifts, and you may sell items you burned yourself by hand. You may not copy, share, sell or give away the patterns or the digital files, in print or digital form.':
+        'Vous pouvez décalquer, transférer et pyrograver les modèles de ce livre pour vos projets personnels et vos cadeaux, et vous pouvez vendre les objets que vous avez pyrogravés vous-même à la main. Vous ne pouvez pas copier, partager, vendre ou donner les modèles ni les fichiers numériques, sous forme imprimée ou numérique.',
+    'Every pattern in this book is also available as a <b>printable PDF</b>, plus {0} bonus designs that are not printed in this book. Print a pattern at any size, as many times as you like, and keep this book whole. <b>The download codes are on the last page of this book (page {1}).</b>':
+        'Chaque modèle de ce livre existe aussi en <b>PDF à imprimer</b>, avec {0} motifs bonus qui ne sont pas imprimés dans ce livre. Imprimez un modèle à la taille voulue, autant de fois que vous le souhaitez, et gardez ce livre intact. <b>Les codes de téléchargement se trouvent à la dernière page de ce livre (page\xa0{1}).</b>',
+    'Scan a code with your phone camera to download every pattern in this book, plus {0} bonus designs. If the main download does not work, use the backup download.':
+        'Scannez un code avec l’appareil photo de votre téléphone pour télécharger tous les modèles de ce livre, plus {0} motifs bonus. Si le téléchargement principal ne fonctionne pas, utilisez le téléchargement de secours.',
+    'Main download':
+        'Téléchargement principal',
+    'Backup download':
+        'Téléchargement de secours',
+})

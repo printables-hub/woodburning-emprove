@@ -1045,3 +1045,19 @@ STRINGS = {
     '<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>':
         '<b>Den QR-Code für die digitale Version und die Bonusmotive findest du auf der letzten Seite dieses Buches (Seite {0}).</b>',
 }
+
+# copyright page and two download codes
+STRINGS.update({
+    'Copyright and use':
+        'Urheberrecht und Nutzung',
+    'You may trace, transfer and burn the patterns in this book for personal projects and for gifts, and you may sell items you burned yourself by hand. You may not copy, share, sell or give away the patterns or the digital files, in print or digital form.':
+        'Sie dürfen die Vorlagen aus diesem Buch für eigene Projekte und Geschenke abpausen, übertragen und brennen, und Sie dürfen Stücke verkaufen, die Sie selbst von Hand gebrannt haben. Sie dürfen die Vorlagen oder die digitalen Dateien nicht kopieren, teilen, verkaufen oder weitergeben, weder gedruckt noch digital.',
+    'Every pattern in this book is also available as a <b>printable PDF</b>, plus {0} bonus designs that are not printed in this book. Print a pattern at any size, as many times as you like, and keep this book whole. <b>The download codes are on the last page of this book (page {1}).</b>':
+        'Jede Vorlage aus diesem Buch gibt es auch als <b>PDF zum Ausdrucken</b>, dazu {0} Bonus-Motive, die nicht in diesem Buch gedruckt sind. Drucken Sie eine Vorlage in jeder Größe und so oft Sie möchten, und lassen Sie dieses Buch ganz. <b>Die Download-Codes finden Sie auf der letzten Seite dieses Buches (Seite {1}).</b>',
+    'Scan a code with your phone camera to download every pattern in this book, plus {0} bonus designs. If the main download does not work, use the backup download.':
+        'Scannen Sie einen Code mit der Kamera Ihres Handys, um jede Vorlage aus diesem Buch und {0} Bonus-Motive herunterzuladen. Wenn der Haupt-Download nicht funktioniert, nutzen Sie den Ersatz-Download.',
+    'Main download':
+        'Haupt-Download',
+    'Backup download':
+        'Ersatz-Download',
+})

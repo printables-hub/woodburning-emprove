@@ -1040,3 +1040,19 @@ STRINGS = {
     '<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>':
         "<b>Il codice QR per la versione digitale e i disegni bonus si trova nell'ultima pagina di questo libro (pagina {0}).</b>",
 }
+
+# copyright page and two download codes
+STRINGS.update({
+    'Copyright and use':
+        'Copyright e utilizzo',
+    'You may trace, transfer and burn the patterns in this book for personal projects and for gifts, and you may sell items you burned yourself by hand. You may not copy, share, sell or give away the patterns or the digital files, in print or digital form.':
+        'Puoi ricalcare, trasferire e pirografare i modelli di questo libro per progetti personali e per regali, e puoi vendere gli oggetti che hai pirografato tu stesso a mano. Non puoi copiare, condividere, vendere o regalare i modelli né i file digitali, né in forma stampata né in forma digitale.',
+    'Every pattern in this book is also available as a <b>printable PDF</b>, plus {0} bonus designs that are not printed in this book. Print a pattern at any size, as many times as you like, and keep this book whole. <b>The download codes are on the last page of this book (page {1}).</b>':
+        'Ogni modello di questo libro è disponibile anche come <b>PDF da stampare</b>, più {0} disegni bonus che non sono stampati in questo libro. Stampa un modello nella misura che vuoi, tutte le volte che vuoi, e tieni il libro intero. <b>I codici per il download sono nell’ultima pagina di questo libro (pagina {1}).</b>',
+    'Scan a code with your phone camera to download every pattern in this book, plus {0} bonus designs. If the main download does not work, use the backup download.':
+        'Inquadra un codice con la fotocamera del telefono per scaricare tutti i modelli di questo libro, più {0} disegni bonus. Se il download principale non funziona, usa il download di riserva.',
+    'Main download':
+        'Download principale',
+    'Backup download':
+        'Download di riserva',
+})

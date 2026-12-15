@@ -2,7 +2,7 @@
 """Build the full KDP interior (8.5 x 11 in, no bleed) and a printable-patterns PDF.
 
 Usage:
-    python3 build_book.py <patterns_folder> <qr_image_or_-> <output_folder> [bonus_folder] [--lang de|fr|it]
+    python3 build_book.py <patterns_folder> <main_url> <backup_url> <output_folder> [bonus_folder] [--lang de|fr|it|es]
 
 The patterns folder holds the Flow images; their names end in _<8-char id>.jpg,
 which is looked up in patterns.py.
@@ -401,6 +401,26 @@ def prep_image(src: Path, dst: Path, box_w_in: float, box_h_in: float):
     return dst
 
 
+def draw_qr(c, url, x, y, size):
+    """A static, vector QR code (no redirect service), drawn as plain squares so no font is referenced."""
+    from reportlab.graphics.barcode import qrencoder
+    q = qrencoder.QRCode(None, qrencoder.QRErrorCorrectLevel.M)
+    q.addData(url)
+    q.make()
+    n = q.getModuleCount()
+    quiet = 4
+    m = size / (n + 2 * quiet)
+    c.saveState()
+    c.setFillColor(white)
+    c.rect(x, y, size, size, stroke=0, fill=1)
+    c.setFillColor(black)
+    for r in range(n):
+        for col in range(n):
+            if q.isDark(r, col):
+                c.rect(x + (col + quiet) * m, y + size - (r + quiet + 1) * m, m, m, stroke=0, fill=1)
+    c.restoreState()
+
+
 # ---------------------------------------------------------------- the book
 class Book:
     def __init__(self, pat_dir, qr, out_dir, bonus_dir=None):
@@ -408,7 +428,7 @@ class Book:
         self.out.mkdir(parents=True, exist_ok=True)
         self.cache = self.out / ".prepared"
         self.cache.mkdir(exist_ok=True)
-        self.qr = None if qr == "-" else qr
+        self.urls = qr
         files = {}
         for d in [pat_dir] + ([bonus_dir] if bonus_dir else []):
             for f in Path(d).iterdir():
@@ -509,8 +529,8 @@ class Book:
             T('<b>{0}</b>').format(TITLE),
             T('Copyright © {0}{1}. All rights reserved.').format(YEAR, ' ' + AUTHOR if AUTHOR else ''),
             T("You may trace, transfer and burn the patterns in this book for personal projects and for gifts, "
-            "and you may sell items you burned yourself by hand. You may not copy, share or sell the patterns "
-            "themselves, in print or digital form."),
+            "and you may sell items you burned yourself by hand. You may not copy, share, sell or give away the patterns "
+            "or the digital files, in print or digital form."),
             T("<b>Safety notice.</b> Wood burning uses tools that get extremely hot and produces smoke. Always "
             "follow the instructions that came with your tool, work in a ventilated area and keep tools away "
             "from children. The author is not responsible for any injury or damage that results from the use "
@@ -520,17 +540,18 @@ class Book:
             pg.para(t, style, gap=8)
 
     def p_freepdf(self, pg):
-        pg.h1(T("Don't cut up your book"), T("Digital version + {0} bonus designs").format(len(self.bonus)))
-        pg.para(T("Every pattern in this book is also available as a <b>printable PDF</b>. Print a pattern at any "
-                "size, as many times as you like, and keep this book whole for reference."))
-        pg.para(T('<b>Bonus:</b> the download also includes {0} extra wildlife and practice designs that are not printed in this book.').format(len(self.bonus)) if self.bonus else T("<b>Bonus:</b> the download also includes extra designs that are not printed in this book."))
-        pg.para(T("<b>The QR code for the digital version and the bonus designs is on the last page of this book (page {0}).</b>").format(len(self.pages)))
-        pg.h = pg.y
+        # page 2: copyright and use, then where to find the download codes
+        pg.h1(T("Copyright and use"))
+        self.p_copyright(pg, at_y=False, style="body")
+        pg.y -= 6
+        pg.tipbox(T("Digital version + {0} bonus designs").format(len(self.bonus)),
+                  T("Every pattern in this book is also available as a <b>printable PDF</b>, plus {0} bonus designs "
+                    "that are not printed in this book. Print a pattern at any size, as many times as you like, and keep "
+                    "this book whole. <b>The download codes are on the last page of this book (page {1}).</b>"
+                    ).format(len(self.bonus), len(self.pages)))
         pg.tipbox(T("Printing tips"), T("Print on plain paper at 100% (\"actual size\") for the size shown in the book. "
                   "To fit a smaller or larger board, use the scale setting of your printer or a copy shop: "
                   "80% for a smaller piece, 120 to 150% for a bigger one. Measure your board first, then choose the size."))
-        pg.para(T("You may also photocopy a pattern for your own use. The patterns are printed on one side only, "
-                "so you can carefully cut along the inner margin if you prefer."), "small")
         pg.footer()
 
     def p_contents(self, pg):
@@ -1103,24 +1124,22 @@ class Book:
                 "center", x=cx, w=cw, gap=8)
         pg.para(T("Happy burning!"), ParagraphStyle("hb", parent=S["center"], fontName="Serif-I", fontSize=15),
                 x=cx, w=cw, gap=16)
-        if self.qr:
-            # the free printable download, again on the last page so it is easy to find
-            box_h = 2.35 * inch
-            c = pg.c
-            c.setFillColor(PALE)
-            c.setStrokeColor(LIGHT)
-            c.roundRect(cx, pg.y - box_h, cw, box_h, 8, fill=1, stroke=1)
-            qs = 1.75 * inch
-            c.drawImage(self.qr, cx + 0.25 * inch, pg.y - box_h + (box_h - qs) / 2, qs, qs, preserveAspectRatio=True)
-            tx = cx + 0.25 * inch + qs + 0.25 * inch
-            ty = pg.y
-            pg.y -= 0.3 * inch
-            pg.para("<b>" + T("Digital version + {0} bonus designs").format(len(self.bonus)) + "</b>", ParagraphStyle("qh", parent=S["h2"], fontSize=16, leading=20),
-                    x=tx, w=cx + cw - tx - 0.2 * inch, gap=6)
-            pg.para(T("Scan this code to get the digital version of every pattern in this book, plus {0} bonus designs.").format(len(self.bonus)), ParagraphStyle("qt", parent=S["small"], fontSize=12, leading=16),
-                    x=tx, w=cx + cw - tx - 0.2 * inch)
-            pg.y = ty - box_h - 16
-        self.p_copyright(pg, at_y=False, style="fine")
+        if self.urls:
+            pg.y -= 4
+            pg.para("<b>" + T("Digital version + {0} bonus designs").format(len(self.bonus)) + "</b>",
+                    ParagraphStyle("qh", parent=S["h2"], alignment=TA_CENTER, fontSize=17, leading=21), x=cx, w=cw, gap=6)
+            pg.para(T("Scan a code with your phone camera to download every pattern in this book, plus {0} bonus designs. "
+                      "If the main download does not work, use the backup download.").format(len(self.bonus)),
+                    "center", x=cx, w=cw, gap=14)
+            qs = 2.1 * inch
+            gap = (W - 2 * qs) / 3
+            top = pg.y
+            for i, (url, lab) in enumerate(zip(self.urls, (T("Main download"), T("Backup download")))):
+                x = gap + i * (qs + gap)
+                draw_qr(pg.c, url, x, top - qs, qs)
+                pg.y = top - qs - 6
+                pg.para("<b>" + lab + "</b>", ParagraphStyle("ql", parent=S["center"], fontSize=14, leading=18),
+                        x=x - 0.3 * inch, w=qs + 0.6 * inch)
         pg.footer()
 
     def p_notes(self, pg):
@@ -1160,15 +1179,16 @@ class Book:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("patterns_folder")
-    ap.add_argument("qr", help="QR code image, or - for none")
+    ap.add_argument("main_url", help="link for the main download QR code")
+    ap.add_argument("backup_url", help="link for the backup download QR code")
     ap.add_argument("output_folder")
     ap.add_argument("bonus_folder", nargs="?")
-    ap.add_argument("--lang", default="en", help="en (default), de, fr or it")
+    ap.add_argument("--lang", default="en", help="en (default), de, fr, it or es")
     ap.add_argument("--no-printable", action="store_true", help="only build the book interior")
     ap.add_argument("--harvest", help="write every English string to this JSON file (for translators)")
     a = ap.parse_args()
     set_language(a.lang)
-    b = Book(a.patterns_folder, a.qr, a.output_folder, a.bonus_folder)
+    b = Book(a.patterns_folder, (a.main_url, a.backup_url), a.output_folder, a.bonus_folder)
     path, n = b.build()
     print(f"interior: {path} ({n} pages)")
     if not a.no_printable and a.lang == "en":   # the printable is the same for every language
